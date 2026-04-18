@@ -1,0 +1,1 @@
+// main.tsx - Punto de entrada de la aplicación

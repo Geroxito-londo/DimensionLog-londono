@@ -1,0 +1,1 @@
+// query.config.ts - QueryClient con staleTime y retry

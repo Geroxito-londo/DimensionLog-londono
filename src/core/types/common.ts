@@ -1,0 +1,1 @@
+// common.ts - RickAndMortyPaginatedResponse<T> y tipos globales

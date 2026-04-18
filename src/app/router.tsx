@@ -1,0 +1,1 @@
+// router.tsx - Configuración de rutas

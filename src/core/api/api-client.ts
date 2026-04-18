@@ -1,0 +1,1 @@
+// api-client.ts - Instancia Axios para Rick and Morty API

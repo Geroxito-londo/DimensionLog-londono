@@ -1,0 +1,1 @@
+// character.service.ts - Funciones puras de fetch

@@ -1,0 +1,1 @@
+// api.config.ts - BASE_URL y constantes de la API

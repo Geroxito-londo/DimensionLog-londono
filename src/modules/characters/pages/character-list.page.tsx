@@ -1,0 +1,1 @@
+// character-list.page.tsx

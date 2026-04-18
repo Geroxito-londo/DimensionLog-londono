@@ -1,0 +1,1 @@
+// lazy-pages.tsx - Lazy loading de páginas

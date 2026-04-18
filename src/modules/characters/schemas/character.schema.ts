@@ -1,0 +1,1 @@
+// character.schema.ts - Validación Zod de la respuesta

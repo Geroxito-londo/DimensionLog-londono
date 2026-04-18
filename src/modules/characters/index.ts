@@ -1,0 +1,1 @@
+// index.ts - Barrel export del módulo

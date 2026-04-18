@@ -1,0 +1,1 @@
+// index.ts - Barrel export de todo design/

@@ -1,0 +1,1 @@
+// character-card.tsx - Tarjeta visual de un personaje
